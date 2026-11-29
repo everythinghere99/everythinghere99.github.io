@@ -185,9 +185,10 @@ function formatPriceWithRupee(rawPrice) {
 function normalizeImageUrl(rawImg) {
   let val = String(rawImg || "").trim();
   if (!val) return "";
-  // Agar galti se comma-joined ya split string aaye to pehla valid https URL lo
-  if (val.includes(",https://")) {
-    val = val.split(",https://")[0].trim();
+  if (val.includes(",")) {
+    const parts = val.split(",").map(s => s.trim());
+    const httpsPart = parts.find(p => /^https?:\/\//i.test(p));
+    val = httpsPart || parts[0];
   }
   return val;
 }
