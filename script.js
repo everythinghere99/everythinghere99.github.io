@@ -3735,6 +3735,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹37",
     affiliateLink: "https://www.amazon.in/dp/B0DCSRVJ4N?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P346",
+    name: "Women's Kurta",
+    images: [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GQBQ3TGL.01._SCLZZZZZZZ_SX900_.jpg"
+    ],
+    description: "Useful Women's Kurta with a stylish design, made for convenient everyday use.",
+    price: "998",
+    affiliateLink: "https://www.amazon.in/dp/B0GQBQ3TGL?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
