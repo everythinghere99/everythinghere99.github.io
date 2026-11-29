@@ -3643,7 +3643,7 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     id: "SHREE-P337",
     name: "Sweatshirt",
     images: [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HB3X5RBC.01._SCLZZZZZZZ_SX900_.jpg"
+        https://i.ibb.co/v6677KF8/Screenshot-20261129-223853-Amazon.jpg
     ],
     description: "Stylish Sweatshirt designed for a comfortable fit and an easy everyday look.",
     price: "₹299",
@@ -3653,7 +3653,7 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     id: "SHREE-P338",
     name: "Korean Jeans",
     images: [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DTPVNSCB.01._SCLZZZZZZZ_SX900_.jpg"
+        https://i.ibb.co/Ps4p8cR5/Screenshot-20261129-223932-Amazon.jpg
     ],
     description: "Useful Korean Jeans with a stylish design, made for convenient everyday use.",
     price: "₹899",
@@ -3723,7 +3723,7 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     id: "SHREE-P345",
     name: "Inch tape",
     images: [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DCSRVJ4N.01._SCLZZZZZZZ_SX900_.jpg"
+        https://i.ibb.co/Q7Z70X0y/Screenshot-20261129-224427-Amazon.jpg
     ],
     description: "Useful Inch tape with a stylish design, made for convenient everyday use.",
     price: "₹37",
@@ -3733,7 +3733,8 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     id: "SHREE-P346",
     name: "Women's Kurta",
     images: [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GQBQ3TGL.01._SCLZZZZZZZ_SX900_.jpg"
+        
+https://i.ibb.co/LDPzXwnQ/Screenshot-20261129-224518-Amazon.jpg
     ],
     description: "Useful Women's Kurta with a stylish design, made for convenient everyday use.",
     price: "₹998",
