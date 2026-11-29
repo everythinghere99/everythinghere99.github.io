@@ -3745,6 +3745,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "998",
     affiliateLink: "https://www.amazon.in/dp/B0GQBQ3TGL?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P347",
+    name: "Women's Kurti",
+    images: [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DWFK7TLX.01._SCLZZZZZZZ_SX900_.jpg"
+    ],
+    description: "Stylish Women's Kurti designed for a comfortable fit and an easy everyday look.",
+    price: "₹699",
+    affiliateLink: "https://www.amazon.in/dp/B0DWFK7TLX?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
