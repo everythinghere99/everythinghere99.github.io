@@ -3573,10 +3573,7 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     id: "SHREE-P330",
     name: "Handmade Mermaid",
     images: [
-        "https://m.media-amazon.com/images/I/71TeKt1D7zL._SY355_PIbundle-8",
-        "TopRight",
-        "0",
-        "0_AA355SH20_.jpg"
+        "https://m.media-amazon.com/images/I/71TeKt1D7zL._SY355_PIbundle-8,TopRight,0,0_AA355SH20_.jpg"
     ],
     description: "Useful Handmade Mermaid with a stylish design, made for convenient everyday use.",
     price: "₹299",
@@ -3649,7 +3646,7 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
         "https://images-na.ssl-images-amazon.com/images/P/B0HB3X5RBC.01._SCLZZZZZZZ_SX900_.jpg"
     ],
     description: "Stylish Sweatshirt designed for a comfortable fit and an easy everyday look.",
-    price: "299",
+    price: "₹299",
     affiliateLink: "https://www.amazon.in/dp/B0HB3X5RBC?tag=pikafinds-21"
 },
 {
@@ -3659,7 +3656,7 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
         "https://images-na.ssl-images-amazon.com/images/P/B0DTPVNSCB.01._SCLZZZZZZZ_SX900_.jpg"
     ],
     description: "Useful Korean Jeans with a stylish design, made for convenient everyday use.",
-    price: "899",
+    price: "₹899",
     affiliateLink: "https://www.amazon.in/dp/B0DTPVNSCB?tag=pikafinds-21"
 },
 {
@@ -3716,10 +3713,7 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     id: "SHREE-P344",
     name: "Anna Creations",
     images: [
-        "https://m.media-amazon.com/images/I/71Dy74atgOL._SY355_PIbundle-8",
-        "TopRight",
-        "0",
-        "0_AA355SH20_.jpg"
+        "https://m.media-amazon.com/images/I/71Dy74atgOL._SY355_PIbundle-8,TopRight,0,0_AA355SH20_.jpg"
     ],
     description: "Useful Anna Creations with a stylish design, made for convenient everyday use.",
     price: "₹306",
@@ -3742,7 +3736,7 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
         "https://images-na.ssl-images-amazon.com/images/P/B0GQBQ3TGL.01._SCLZZZZZZZ_SX900_.jpg"
     ],
     description: "Useful Women's Kurta with a stylish design, made for convenient everyday use.",
-    price: "998",
+    price: "₹998",
     affiliateLink: "https://www.amazon.in/dp/B0GQBQ3TGL?tag=pikafinds-21"
 },
 {
@@ -5266,6 +5260,20 @@ let cart = JSON.parse(localStorage.getItem('shree_cart')) || [];
 let selectedVariantColorIdx = 0;
 let selectedVariantSizeIdx = 0;
 let savedScrollPos = 0;
+
+const FALLBACK_PRODUCT_IMG = "https://i.ibb.co/kVCdCZqx/1785062539076.png";
+
+function onImgErrorFallback(imgEl, extraUrls = []) {
+  const step = Number(imgEl.dataset.fbStep || 0);
+  if (Array.isArray(extraUrls) && step < extraUrls.length && extraUrls[step]) {
+    imgEl.dataset.fbStep = String(step + 1);
+    imgEl.src = extraUrls[step];
+    return;
+  }
+  imgEl.onerror = null;
+  imgEl.src = FALLBACK_PRODUCT_IMG;
+}
+
 // ==================== 4. PRODUCT CARD RENDERING ====================
 // Render Home Products
 const homeContainer = document.getElementById('home-products');
@@ -5290,7 +5298,7 @@ const firstImg = (Array.isArray(product.images) && product.images.length > 0)
 const cleanPrice = String(product.price ?? '').trim().replace(/^[₹\s]+/, '');
 const displayPrice = `₹${cleanPrice}`;
 const swipeImagesHtml = `<div class="swipe-img-item" onclick="openLightbox('finds',
-${index}, 0)"><img src="${firstImg}" alt="product image"></div>`;
+${index}, 0)">const swipeImagesHtml = `<div class="swipe-img-item" onclick="openLightbox('finds', ${index}, 0)"><img src="${firstImg}" alt="${product.name}" onerror="onImgErrorFallback(this)"></div>`;
 findsHtml += `
 <div class="product-card">
 <div class="swipe-gallery-container" id="swipe-container-finds-${index}">
