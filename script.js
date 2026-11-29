@@ -5291,15 +5291,14 @@ homeContainer.innerHTML = homeHtml;
 const findsContainer = document.getElementById('finds-products');
 let findsHtml = '';
 affiliateProducts.forEach((product, index) => {
-// Single main image display (matches Closet layout)
-const firstImg = (Array.isArray(product.images) && product.images.length > 0)
-? product.images[0]
-: (product.image || product.images || '');
-const cleanPrice = String(product.price ?? '').trim().replace(/^[₹\s]+/, '');
-const displayPrice = `₹${cleanPrice}`;
-const swipeImagesHtml = `<div class="swipe-img-item" onclick="openLightbox('finds',
-${index}, 0)">const swipeImagesHtml = `<div class="swipe-img-item" onclick="openLightbox('finds', ${index}, 0)"><img src="${firstImg}" alt="${product.name}" onerror="onImgErrorFallback(this)"></div>`;
-findsHtml += `
+  const firstImg = (Array.isArray(product.images) && product.images.length > 0)
+    ? product.images[0]
+    : (product.image || product.images || '');
+  const cleanPrice = String(product.price ?? '').trim().replace(/^[₹\s]+/, '');
+  const displayPrice = cleanPrice ? `₹${cleanPrice}` : '';
+  const safeName = String(product.name || '').replace(/"/g, '&quot;');
+  const swipeImagesHtml = `<div class="swipe-img-item" onclick="openLightbox('finds', ${index}, 0)"><img src="${firstImg}" alt="${safeName}" onerror="onImgErrorFallback(this)"></div>`;
+  findsHtml += `
 <div class="product-card">
 <div class="swipe-gallery-container" id="swipe-container-finds-${index}">
 ${swipeImagesHtml}
@@ -5315,6 +5314,7 @@ class="btn-small">View Deal</a>
 `;
 });
 findsContainer.innerHTML = findsHtml;
+
 // Render Closet Products
 const closetContainer = document.getElementById('closet-products');
 let closetHtml = '';
