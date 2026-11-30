@@ -3752,33 +3752,23 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
 },
 {
     id: "SHREE-P348",
-    name: "Women's Necklace",
+    name: "Stylish Keychain",
     images: [
         "https://m.media-amazon.com/images/I/61hlg0IeCDL._SX342_.jpg"
     ],
-    description: "Elegant Women's Necklace that adds a simple and stylish touch to your everyday look.",
+    description: "Elegant Stylish Keychain that adds a simple and stylish touch to your everyday look.",
     price: "₹179",
     affiliateLink: "https://www.amazon.in/dp/B0HFFBXW3K?tag=pikafinds-21"
 },
 {
     id: "SHREE-P349",
-    name: "Women's Backpack",
+    name: "Cozy Keychains",
     images: [
         "https://m.media-amazon.com/images/I/71fWB9hl43L._SY355_.jpg"
     ],
-    description: "Useful Women's Backpack with a stylish design, made for convenient everyday use.",
+    description: "Cute keychains with a stylish design, made for happily everyday use.",
     price: "₹448",
     affiliateLink: "https://www.amazon.in/dp/B0H5CY273K?tag=pikafinds-21"
-},
-{
-    id: "SHREE-P350",
-    name: "Teddy Keychain",
-    images: [
-        "https://m.media-amazon.com/images/I/61JHMf1u4AL._SY355_.jpg"
-    ],
-    description: "Useful Teddy Keychain with a stylish design, made for convenient everyday use.",
-    price: "₹349",
-    affiliateLink: "https://www.amazon.in/dp/B0FNCJW95T?tag=pikafinds-21"
 },
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
