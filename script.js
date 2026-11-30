@@ -3800,6 +3800,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹149",
     affiliateLink: "https://www.amazon.in/dp/B0F249CXDY?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P353",
+    name: "Reversible Octopus",
+    images: [
+        "https://m.media-amazon.com/images/I/41mhngFwPfL._SX355_.jpg"
+    ],
+    description: "Stylish Reversible Octopus designed for a comfortable fit and an easy everyday look.",
+    price: "₹197",
+    affiliateLink: "https://www.amazon.in/dp/B0C8NSP666?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
