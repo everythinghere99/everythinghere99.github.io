@@ -3750,6 +3750,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹699",
     affiliateLink: "https://www.amazon.in/dp/B0DWFK7TLX?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P348",
+    name: "Women's Necklace",
+    images: [
+        "https://m.media-amazon.com/images/I/61hlg0IeCDL._SX342_.jpg"
+    ],
+    description: "Elegant Women's Necklace that adds a simple and stylish touch to your everyday look.",
+    price: "₹179",
+    affiliateLink: "https://www.amazon.in/dp/B0HFFBXW3K?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
