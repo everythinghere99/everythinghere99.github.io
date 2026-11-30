@@ -3770,6 +3770,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹448",
     affiliateLink: "https://www.amazon.in/dp/B0H5CY273K?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P350",
+    name: "Cute Keychains",
+    images: [
+        "https://m.media-amazon.com/images/I/61UHn482R2L._SX342_.jpg"
+    ],
+    description: "Useful Cute Keychains with a stylish design, made for convenient everyday use.",
+    price: "₹249",
+    affiliateLink: "https://www.amazon.in/dp/B0H5T4R8NQ?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
