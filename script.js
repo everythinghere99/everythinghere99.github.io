@@ -3790,6 +3790,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹349",
     affiliateLink: "https://www.amazon.in/dp/B0FNCJW95T?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P352",
+    name: "Smuff Keychain",
+    images: [
+        "https://m.media-amazon.com/images/I/61VzWZi4QlL._SY355_.jpg"
+    ],
+    description: "Useful Smuff Keychain with a stylish design, made for convenient everyday use.",
+    price: "₹149",
+    affiliateLink: "https://www.amazon.in/dp/B0F249CXDY?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
