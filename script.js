@@ -3780,6 +3780,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹249",
     affiliateLink: "https://www.amazon.in/dp/B0H5T4R8NQ?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P351",
+    name: "Teddy Keychain",
+    images: [
+        "https://m.media-amazon.com/images/I/61JHMf1u4AL._SY355_.jpg"
+    ],
+    description: "Useful Teddy Keychain with a stylish design, made for convenient everyday use.",
+    price: "₹349",
+    affiliateLink: "https://www.amazon.in/dp/B0FNCJW95T?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
