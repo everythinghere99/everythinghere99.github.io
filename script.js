@@ -3760,6 +3760,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹179",
     affiliateLink: "https://www.amazon.in/dp/B0HFFBXW3K?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P349",
+    name: "Women's Backpack",
+    images: [
+        "https://m.media-amazon.com/images/I/71fWB9hl43L._SY355_.jpg"
+    ],
+    description: "Useful Women's Backpack with a stylish design, made for convenient everyday use.",
+    price: "₹448",
+    affiliateLink: "https://www.amazon.in/dp/B0H5CY273K?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
