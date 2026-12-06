@@ -3,6 +3,8 @@
 <head>
 <meta name="p:domain_verify" content="220c8e0ed72be8823d8443853d712deb"/>
 <meta charset="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.emailjs.com https://shree-commerce-backend.onrender.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; object-src 'none'; base-uri 'self';">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Shree's Store</title> <!-- Fonts --> <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Nunito:wght@400;500;600;700&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet"> <!-- FontAwesome --> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> <!-- EmailJS SDK --> <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script> <!-- EmailJS is intentionally initialized with the ORDER account. Contact email uses its own Public Key directly in emailjs.send(). --> <script type="text/javascript"> (function () { emailjs.init("rtEfinvD0NNpYxlO2"); })(); </script> <!-- CSS --> <link rel="stylesheet" href="style.css"> </head> <body style="display: flex; flex-direction: column; min-height: 100vh;"> <header> <div class="header-top"> <div class="logo" style="-webkit-tap-highlight-color: transparent;"> <span class="logo-text">Shree's Store <i class="fa-regular fa-heart logo-heart"></i></span>
 </div>
@@ -85,8 +87,6 @@ Proceed to Checkout 🤍
 <div class="checkout-container">
 <button class="btn-back" onclick="switchPage('closet-page', document.getElementById('nav-closet')); toggleCartDrawer();">
   <i class="fa-solid fa-arrow-left"></i> Back to Cart
-</button>
-<i class="fa-solid fa-arrow-left"></i> Back to Cart
 </button>
 <h2>Checkout Details ✨</h2>
 <form id="order-form" onsubmit="handlePlaceOrder(event)">
@@ -304,14 +304,26 @@ onclick="switchPage('contact-page', document.getElementById('nav-contact'))"></s
 <li><a onclick="switchPage('about-page', document.getElementById('nav-about'))">About Us</a></li>
 <li><a onclick="switchPage('contact-page', document.getElementById('nav-contact'))">Contact</a></li>
 <li><a href="#" onclick="checkAdminPassword(event)">Admin's Work</a></li> </ul> </div> <div class="footer-mobile-col"> <h4>Contact Us</h4> <p> <strong>Email:</strong><br> pikapipikachuu2009@gmail.com </p> <div class="mobile-pot-crop"> <img src="https://i.ibb.co/XktGmpdb/file-00000000becc8208891c44f11d4fb2d6-5.png" alt="Sticker and Pot"> </div> </div> </div> </div> </footer> <!-- LIGHTBOX --> <div id="image-lightbox" class="lightbox-modal"> <span class="close-lightbox" onclick="closeLightbox()">&times;</span> <i class="fa-solid fa-chevron-left lightbox-nav lightbox-prev" onclick="changeLightboxImage(-1)"></i> <div class="lightbox-content" id="lightbox-box"> <img class="lightbox-img" id="lightbox-main-img" src=""> </div> <i class="fa-solid fa-chevron-right lightbox-nav lightbox-next" onclick="changeLightboxImage(1)"></i> </div> <!-- JS --> <script src="script.js"></script> <script>
+function hashPassword(str) {
+    let h1 = 0x811c9dc5;
+    let h2 = 0x9e3779b9;
+    for (let i = 0; i < str.length; i++) {
+        const c = str.charCodeAt(i);
+        h1 = Math.imul(h1 ^ c, 0x01000193);
+        h2 = Math.imul(h2 ^ c, 0x01000193);
+    }
+    return (h1 >>> 0).toString(16).padStart(8, '0') + (h2 >>> 0).toString(16).padStart(8, '0');
+}
+
 function checkAdminPassword(event) {
     event.preventDefault();
-    let password = prompt("Please enter admin's password:");
+    const password = prompt("Please enter admin's password:");
+    if (password === null) return;
 
-    if (password === "chepu") {
+    if (hashPassword(password) === "99461252c5ab391e") {
         window.location.href = "extractor-choice.html";
-    } else if (password !== null) {
+    } else {
         alert("Galat password! Entry restricted.");
     }
 }
-</script> </body> </html> 
+</script> </body> </html>
