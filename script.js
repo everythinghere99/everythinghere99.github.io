@@ -3810,6 +3810,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹197",
     affiliateLink: "https://www.amazon.in/dp/B0C8NSP666?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P354",
+    name: "Women's hairclips set",
+    images: [
+        "https://m.media-amazon.com/images/I/51aK3xqIA1L._SY355_PIbundle-8"
+    ],
+    description: "Useful Women's hairclips set with a stylish design, made for convenient everyday use.",
+    price: "₹292",
+    affiliateLink: "https://www.amazon.in/dp/B0BRG6Q2PL?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
