@@ -3812,16 +3812,6 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
 },
 {
     id: "SHREE-P354",
-    name: "Women's hairclips set",
-    images: [
-        "https://m.media-amazon.com/images/I/51aK3xqIA1L._SY355_PIbundle-8"
-    ],
-    description: "Useful Women's hairclips set with a stylish design, made for convenient everyday use.",
-    price: "₹292",
-    affiliateLink: "https://www.amazon.in/dp/B0BRG6Q2PL?tag=pikafinds-21"
-},
-{
-    id: "SHREE-P355",
     name: "Women's Earrings",
     images: [
         "https://m.media-amazon.com/images/I/71+hqtMyn4L._SY395_.jpg"
@@ -3831,7 +3821,7 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     affiliateLink: "https://www.amazon.in/dp/B0HPBDDRP2?tag=pikafinds-21"
 },
 {
-    id: "SHREE-P356",
+    id: "SHREE-P355",
     name: "Women's hair clip",
     images: [
         "https://m.media-amazon.com/images/I/71d0OwzZjhL._SY355_.jpg"
@@ -3841,7 +3831,7 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     affiliateLink: "https://www.amazon.in/dp/B0CRVXWXM2?tag=pikafinds-21"
 },
 {
-    id: "SHREE-P357",
+    id: "SHREE-P356",
     name: "Women's Earrings",
     images: [
         "https://m.media-amazon.com/images/I/81GnkNbtMAL._SY395_.jpg"
@@ -3851,7 +3841,7 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     affiliateLink: "https://www.amazon.in/dp/B0BRSTCZZC?tag=pikafinds-21"
 },
 {
-    id: "SHREE-P358",
+    id: "SHREE-P357",
     name: "Women's Clips Set",
     images: [
         "https://i.ibb.co/ync9PMhg/IMG-20261215-WA0007.jpg"
