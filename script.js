@@ -3850,6 +3850,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹292",
     affiliateLink: "https://www.amazon.in/dp/B0BRG6Q2PL?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P358",
+    name: "Women's Handbag",
+    images: [
+        "https://m.media-amazon.com/images/I/61+31L8cd-L._SY395_.jpg"
+    ],
+    description: "Useful Women's Handbag with a stylish design, made for convenient everyday use.",
+    price: "₹1299",
+    affiliateLink: "https://www.amazon.in/dp/B0DWN6151P?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
