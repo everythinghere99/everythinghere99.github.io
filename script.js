@@ -3950,6 +3950,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹157",
     affiliateLink: "https://www.amazon.in/dp/B0H4WC9VT1?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P368",
+    name: "Women's Scarf",
+    images: [
+        "https://i.ibb.co/KCKwjCq/women-s-scarf.jpg"
+    ],
+    description: "Useful Women's Scarf with a stylish design, made for convenient everyday use.",
+    price: "₹399",
+    affiliateLink: "https://www.amazon.in/dp/B0HW2W8CS9?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
