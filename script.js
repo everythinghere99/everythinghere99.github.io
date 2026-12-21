@@ -3870,6 +3870,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹1049",
     affiliateLink: "https://www.amazon.in/dp/B0HMP72V7D?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P360",
+    name: "Women's sweater",
+    images: [
+        "https://m.media-amazon.com/images/I/71AojIS8kGL._SY445_.jpg"
+    ],
+    description: "Useful Women's sweater with a stylish design, made for convenient everyday use.",
+    price: "₹709",
+    affiliateLink: "https://www.amazon.in/dp/B0HKSTYVNF?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
