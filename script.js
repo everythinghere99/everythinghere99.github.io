@@ -3890,6 +3890,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹199",
     affiliateLink: "https://www.amazon.in/dp/B0GHKCB8DD?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P362",
+    name: "Lamp",
+    images: [
+        "https://i.ibb.co/WNHhKfYW/lamp.jpg"
+    ],
+    description: "Useful Lamp with a practical design for a cozy and convenient setup.",
+    price: "₹359",
+    affiliateLink: "https://www.amazon.in/dp/B0H2MNK4JW?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
