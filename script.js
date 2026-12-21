@@ -3900,6 +3900,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹359",
     affiliateLink: "https://www.amazon.in/dp/B0H2MNK4JW?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P363",
+    name: "Women's Women's Winter",
+    images: [
+        "https://i.ibb.co/G3s2tGGM/women-s-women-s-winter.jpg"
+    ],
+    description: "Useful Women's Women's Winter with a stylish design, made for convenient everyday use.",
+    price: "₹1499",
+    affiliateLink: "https://www.amazon.in/dp/B0G1J497NT?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
