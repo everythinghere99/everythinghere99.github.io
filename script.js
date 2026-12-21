@@ -3880,6 +3880,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹709",
     affiliateLink: "https://www.amazon.in/dp/B0HKSTYVNF?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P361",
+    name: "Women's Tulip Bow",
+    images: [
+        "https://i.ibb.co/4wD7RbG6/women-s-tulip-bow.jpg"
+    ],
+    description: "Useful Women's Tulip Bow with a stylish design, made for convenient everyday use.",
+    price: "₹199",
+    affiliateLink: "https://www.amazon.in/dp/B0GHKCB8DD?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
