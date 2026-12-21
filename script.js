@@ -3920,6 +3920,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹598",
     affiliateLink: "https://www.amazon.in/dp/B0BF19L26G?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P365",
+    name: "Women's Earrings",
+    images: [
+        "https://i.ibb.co/fGQqgL55/women-s-earrings.jpg"
+    ],
+    description: "Elegant Women's Earrings that adds a simple and stylish touch to your everyday look.",
+    price: "₹420",
+    affiliateLink: "https://www.amazon.in/dp/B0HSCLWTMW?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
