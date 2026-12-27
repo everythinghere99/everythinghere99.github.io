@@ -2,71 +2,404 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shree's Store - Choose Extractor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Shree's Store — Choose Extractor</title>
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script>
+(function () {
+  try {
+    if (localStorage.getItem('shree_theme') === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  } catch (e) {}
+})();
+</script>
 <style>
-*{box-sizing:border-box}
-body{
-    margin:0;
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:20px;
-    font-family:Arial,Helvetica,sans-serif;
-    background:#faf8f3;
-    color:#303030;
-}
-.box{
-    width:min(100%,460px);
-    background:#fff;
-    border:1px solid #e7e2d9;
-    border-radius:22px;
-    padding:28px 20px;
-    text-align:center;
-    box-shadow:0 8px 30px rgba(0,0,0,.06);
-}
-h1{margin:0 0 8px;color:#4f7055;font-size:27px}
-p{color:#777;font-size:14px;margin:0 0 24px}
-.buttons{display:grid;gap:13px}
-button{
-    width:100%;
-    padding:17px 16px;
-    border:0;
-    border-radius:14px;
-    cursor:pointer;
-    font-size:16px;
-    font-weight:800;
-}
-.amazon{background:#f2b24b;color:#fff}
-.meesho{background:#e99ab3;color:#fff}
-.back{
-    margin-top:18px;
-    background:#f3f0e9;
-    color:#444;
-    font-size:13px;
-    padding:11px;
-}
+  :root {
+    --bg-a: #FDF6EE;
+    --bg-b: #F7EBDF;
+    --card-bg: #FFFDF9;
+    --border-soft: #E8D5C4;
+    --dash-border: #E5CBB5;
+    --text-main: #462F1E;
+    --text-sub: #8A715D;
+    --pill-bg: #F9E5D5;
+    --pill-text: #8A5A3A;
+    --shadow: 0 14px 36px rgba(102, 74, 52, 0.1);
+  }
+  html[data-theme="dark"] {
+    --bg-a: #181411;
+    --bg-b: #120F0D;
+    --card-bg: #201C18;
+    --border-soft: #362F28;
+    --dash-border: #42382F;
+    --text-main: #F5ECE3;
+    --text-sub: #B8A696;
+    --pill-bg: #322922;
+    --pill-text: #EBCDB8;
+    --shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 14px;
+    font-family: 'Comic Neue', 'Nunito', cursive, sans-serif;
+    background:
+      radial-gradient(circle at 12% 10%, rgba(246, 200, 207, 0.28), transparent 42%),
+      radial-gradient(circle at 88% 90%, rgba(213, 228, 214, 0.35), transparent 44%),
+      linear-gradient(160deg, var(--bg-a) 0%, var(--bg-b) 100%);
+    color: var(--text-main);
+    overflow-x: hidden;
+  }
+
+  html[data-theme="dark"] body {
+    background:
+      radial-gradient(circle at 15% 10%, rgba(230, 154, 160, 0.08), transparent 40%),
+      radial-gradient(circle at 85% 90%, rgba(136, 179, 142, 0.08), transparent 42%),
+      linear-gradient(160deg, var(--bg-a) 0%, var(--bg-b) 100%);
+  }
+
+  .wrap {
+    position: relative;
+    width: 100%;
+    max-width: 410px;
+  }
+
+  /* Cute corner bow SVG */
+  .corner-bow {
+    position: absolute;
+    top: -18px;
+    right: -10px;
+    width: 72px;
+    height: auto;
+    z-index: 4;
+    pointer-events: none;
+    filter: drop-shadow(0 4px 8px rgba(102, 74, 52, 0.12));
+  }
+
+  .card {
+    position: relative;
+    background: var(--card-bg);
+    border: 1.5px solid var(--border-soft);
+    border-radius: 28px;
+    padding: 28px 20px 22px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    overflow: hidden;
+  }
+
+  /* Inner dashed cozy frame */
+  .card::before {
+    content: '';
+    position: absolute;
+    inset: 7px;
+    border: 1.3px dashed var(--dash-border);
+    border-radius: 22px;
+    pointer-events: none;
+  }
+
+  /* Soft bottom leaf accent */
+  .leaf-deco {
+    position: absolute;
+    left: 6px;
+    bottom: 6px;
+    width: 62px;
+    opacity: 0.65;
+    pointer-events: none;
+  }
+
+  .card-content {
+    position: relative;
+    z-index: 2;
+  }
+
+  .top-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+  }
+
+  .badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: var(--pill-bg);
+    color: var(--pill-text);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 999px;
+  }
+
+  .theme-btn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid var(--border-soft);
+    background: var(--bg-a);
+    color: var(--text-main);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12.5px;
+    cursor: pointer;
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .theme-btn:active { transform: scale(0.86); }
+
+  h1 {
+    font-size: 27px;
+    font-weight: 700;
+    color: var(--text-main);
+    line-height: 1.2;
+    margin-bottom: 5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  }
+  h1 i { color: #E28E8E; font-size: 19px; }
+
+  .subtitle {
+    font-size: 13px;
+    color: var(--text-sub);
+    margin-bottom: 16px;
+  }
+
+  .heart-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 auto 18px;
+    max-width: 240px;
+  }
+  .heart-divider span { flex: 1; height: 1px; background: var(--border-soft); }
+  .heart-divider i { font-size: 11px; color: #DF9BA3; }
+
+  .btn-list {
+    display: grid;
+    gap: 12px;
+  }
+
+  .ext-btn {
+    width: 100%;
+    border-radius: 20px;
+    padding: 14px 14px;
+    border: 1.5px solid transparent;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+    box-shadow: 0 6px 16px rgba(102, 74, 52, 0.06);
+  }
+  .ext-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(102, 74, 52, 0.11); }
+  .ext-btn:active { transform: scale(0.95); }
+
+  /* Amazon pastel butter card */
+  .ext-btn.amazon {
+    background: #FCF5E1;
+    border-color: #EBD8A8;
+    color: #5A4019;
+  }
+  .ext-btn.amazon .ext-ico {
+    background: #F4C86A;
+    color: #4B3310;
+  }
+  .ext-btn.amazon .ext-arrow {
+    background: rgba(255, 255, 255, 0.78);
+    color: #8A611E;
+  }
+
+  /* Meesho pastel rose card */
+  .ext-btn.meesho {
+    background: #FCECEF;
+    border-color: #EFCAD2;
+    color: #5C2F39;
+  }
+  .ext-btn.meesho .ext-ico {
+    background: #F0A3B2;
+    color: #4F232C;
+  }
+  .ext-btn.meesho .ext-arrow {
+    background: rgba(255, 255, 255, 0.78);
+    color: #9A5160;
+  }
+
+  /* Dark mode button colors */
+  html[data-theme="dark"] .ext-btn.amazon {
+    background: #2C251B;
+    border-color: #4A3D28;
+    color: #F6E6C2;
+  }
+  html[data-theme="dark"] .ext-btn.amazon .ext-arrow {
+    background: #3A3022;
+    color: #F2D28B;
+  }
+  html[data-theme="dark"] .ext-btn.meesho {
+    background: #2E2124;
+    border-color: #4D353A;
+    color: #F8DCE1;
+  }
+  html[data-theme="dark"] .ext-btn.meesho .ext-arrow {
+    background: #3D2B2F;
+    color: #F2B5C0;
+  }
+
+  .ext-ico {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .ext-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+  .ext-text strong {
+    font-size: 16.5px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .ext-text small {
+    font-size: 11.5px;
+    opacity: 0.78;
+    font-weight: 700;
+  }
+
+  .ext-arrow {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11.5px;
+    flex-shrink: 0;
+  }
+
+  .back-btn {
+    margin-top: 18px;
+    appearance: none;
+    border: 1.5px solid var(--border-soft);
+    background: var(--bg-a);
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 18px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease;
+  }
+  .back-btn:hover { background: var(--pill-bg); }
+  .back-btn:active { transform: scale(0.93); }
 </style>
 </head>
 <body>
-<div class="box">
-    <h1>Admin's Work 🔐</h1>
-    <p>Choose the extractor you want to use.</p>
+  <div class="wrap">
+    <!-- Cute Pink Ribbon Bow SVG -->
+    <svg class="corner-bow" viewBox="0 0 84 64" fill="none" aria-hidden="true">
+      <path d="M44 30C34 18 14 14 9 25C5 34 22 40 42 33Z" fill="#F6C8CF" stroke="#E4A2AE" stroke-width="1.2"/>
+      <path d="M48 31C62 24 78 30 74 41C70 50 54 44 46 34Z" fill="#F6C8CF" stroke="#E4A2AE" stroke-width="1.2"/>
+      <path d="M41 34L28 56L37 54L45 36Z" fill="#F2B8C2" stroke="#E4A2AE" stroke-width="1.1"/>
+      <path d="M47 35L60 58L51 55L44 36Z" fill="#F2B8C2" stroke="#E4A2AE" stroke-width="1.1"/>
+      <circle cx="44" cy="32" r="5.5" fill="#EFA8B5" stroke="#DE96A4" stroke-width="1.1"/>
+    </svg>
 
-    <div class="buttons">
-        <button class="amazon" onclick="location.href='admin.html'">
-            🛒 Amazon Extractor
-        </button>
+    <div class="card">
+      <!-- Botanical Leaf Deco -->
+      <svg class="leaf-deco" viewBox="0 0 80 70" fill="none" aria-hidden="true">
+        <path d="M4,66 Q18,38 56,16" stroke="#DFC8B4" stroke-width="1.3" stroke-linecap="round"/>
+        <path d="M18,48 Q12,32 26,28 Q28,42 18,48Z" stroke="#DFC8B4" stroke-width="1.2"/>
+        <path d="M32,36 Q42,36 46,48 Q34,48 32,36Z" stroke="#DFC8B4" stroke-width="1.2"/>
+        <path d="M28,34 Q24,18 38,14 Q40,26 28,34Z" stroke="#DFC8B4" stroke-width="1.2"/>
+      </svg>
 
-        <button class="meesho" onclick="location.href='meesho-admin.html'">
-            🛍️ Meesho Extractor
+      <div class="card-content">
+        <div class="top-row">
+          <span class="badge-pill">✨ Admin Corner ✨</span>
+          <button type="button" class="theme-btn" id="themeBtn" aria-label="Toggle theme" onclick="toggleTheme()">
+            <i class="fa-solid fa-moon" id="themeIco"></i>
+          </button>
+        </div>
+
+        <h1>Shree's Extractor <i class="fa-solid fa-heart"></i></h1>
+        <p class="subtitle">Choose the tool you want to open today</p>
+
+        <div class="heart-divider" aria-hidden="true">
+          <span></span>
+          <i class="fa-regular fa-heart"></i>
+          <span></span>
+        </div>
+
+        <div class="btn-list">
+          <button type="button" class="ext-btn amazon" onclick="location.href='admin.html'">
+            <span class="ext-ico">🛒</span>
+            <span class="ext-text">
+              <strong>Amazon Extractor</strong>
+              <small>Fetch links for Shree's Finds</small>
+            </span>
+            <span class="ext-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </button>
+
+          <button type="button" class="ext-btn meesho" onclick="location.href='meesho-admin.html'">
+            <span class="ext-ico">🛍️</span>
+            <span class="ext-text">
+              <strong>Meesho Extractor</strong>
+              <small>Add products to Shree's Closet</small>
+            </span>
+            <span class="ext-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </button>
+        </div>
+
+        <button type="button" class="back-btn" onclick="location.href='index.html'">
+          <i class="fa-solid fa-arrow-left"></i> Back to Store
         </button>
+      </div>
     </div>
+  </div>
 
-    <button class="back" onclick="location.href='index.html'">
-        ← Back to Store
-    </button>
-</div>
+  <script>
+    function syncIcon() {
+      var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      var ico = document.getElementById('themeIco');
+      if (ico) ico.className = dark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+    }
+    function toggleTheme() {
+      var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (isDark) {
+        document.documentElement.removeAttribute('data-theme');
+        try { localStorage.setItem('shree_theme', 'light'); } catch (e) {}
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        try { localStorage.setItem('shree_theme', 'dark'); } catch (e) {}
+      }
+      syncIcon();
+    }
+    syncIcon();
+  </script>
 </body>
 </html>
