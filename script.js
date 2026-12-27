@@ -3970,6 +3970,16 @@ affiliateLink: "https://www.amazon.in/dp/B0DXPFN8C2?tag=pikafinds-21"
     price: "₹356",
     affiliateLink: "https://www.amazon.in/dp/B0DQY8MWFL?tag=pikafinds-21"
 },
+{
+    id: "SHREE-P370",
+    name: "Snow toy",
+    images: [
+        "https://m.media-amazon.com/images/I/61AkIKY2niL._SY355_.jpg"
+    ],
+    description: "Useful Snow toy with a stylish design, made for convenient everyday use.",
+    price: "₹199",
+    affiliateLink: "https://www.amazon.in/dp/B0DPC337NR?tag=pikafinds-21"
+},
 ];
 // ==================== 2. RESELLING CLOSET PRODUCTS ====================
 // RESELLING CLOSET PRODUCTS
